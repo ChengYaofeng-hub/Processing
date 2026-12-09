@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Processing.App/Processing.App.csproj" />
+    <Project Path="src/Processing.Core/Processing.Core.csproj" />
+    <Project Path="src/Processing.Devices.Laser/Processing.Devices.Laser.csproj" />
+    <Project Path="src/Processing.Devices.Laser.Worker/Processing.Devices.Laser.Worker.csproj" />
+    <Project Path="src/Processing.Devices.LinuxCnc/Processing.Devices.LinuxCnc.csproj" />
+    <Project Path="src/Processing.Simulator/Processing.Simulator.csproj" />
+  </Folder>
+</Solution>

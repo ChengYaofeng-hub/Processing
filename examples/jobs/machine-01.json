@@ -1,0 +1,10 @@
+{
+  "machine_profile_id": "machine-01",
+  "work_bounds_mm": {"x": [0, 100], "y": [0, 100], "z": [-10, 100]},
+  "laser_field_mm": {"x": [-50, 50], "y": [-50, 50]},
+  "stock_ids": ["foil-10mm", "foil-15mm"],
+  "pens": {"tack-low-heat": 1, "scan-standard": 2},
+  "tool_ids": ["T1"],
+  "max_feed_mm_per_min": 1000,
+  "max_spindle_rpm": 10000
+}

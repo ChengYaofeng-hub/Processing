@@ -1,0 +1,82 @@
+<Window x:Class="Processing.App.Simulation.SimulationSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="模拟参数" Width="850" Height="610" MinWidth="720" MinHeight="500"
+        WindowStartupLocation="CenterOwner" FontFamily="Microsoft YaHei UI, Segoe UI" FontSize="13" Background="#EDF2F5">
+    <Window.Resources>
+        <ResourceDictionary Source="../Workspace/WorkspaceStyles.xaml" />
+    </Window.Resources>
+    <DockPanel Margin="15">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+            <TextBlock Text="新模拟的参数" Style="{StaticResource SectionTitle}" />
+            <TextBlock Text="尺寸以毫米为单位。已暂停的运行继续使用启动时的配置。" Foreground="{StaticResource Muted}" Margin="0,4,0,0" />
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom" Margin="0,9,0,0">
+            <TextBlock x:Name="SettingsNotice" Foreground="#853528" TextWrapping="Wrap" Margin="0,0,0,6" />
+            <WrapPanel HorizontalAlignment="Right">
+                <Button x:Name="SaveSettingsButton" Content="另存执行配置…" Click="Save_Click" />
+                <Button x:Name="ApplySettingsButton" Content="应用参数" IsDefault="True" Style="{StaticResource PrimaryButton}" Click="Apply_Click" />
+                <Button Content="取消" IsCancel="True" />
+            </WrapPanel>
+        </StackPanel>
+        <TabControl>
+            <TabItem Header="运动" Padding="12,7">
+                <DataGrid x:Name="MotionGrid" Margin="8" AutomationProperties.Name="模拟运动参数">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="参数" Binding="{Binding Label}" IsReadOnly="True" Width="2*" />
+                        <DataGridTextColumn Header="数值" Binding="{Binding Value, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            <TabItem Header="料堆" Padding="12,7">
+                <DataGrid x:Name="StockGrid" Margin="8" AutomationProperties.Name="模拟料堆参数">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="料堆" Binding="{Binding Id}" IsReadOnly="True" Width="112" />
+                        <DataGridTextColumn Header="取料 X" Binding="{Binding X, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="取料 Y" Binding="{Binding Y, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="剩余片数" Binding="{Binding Remaining, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="顶面 Z" Binding="{Binding TopZ, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="片厚" Binding="{Binding Thickness, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="取料偏置" Binding="{Binding Offset, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        <DataGridTextColumn Header="等待 ms" Binding="{Binding Wait, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            <TabItem Header="激光" Padding="12,7">
+                <DockPanel Margin="8">
+                    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+                        <TextBlock Text="模拟启动方式" VerticalAlignment="Center" Margin="0,0,8,0" />
+                        <ComboBox x:Name="StartModeChoice" Width="130" SelectionChanged="Mode_Changed" AutomationProperties.Name="模拟激光启动方式">
+                            <ComboBoxItem Content="软件启动" />
+                            <ComboBoxItem Content="外部触发" />
+                        </ComboBox>
+                        <CheckBox x:Name="Pin20Check" Content="要求本次 PIN20 完成反馈" VerticalAlignment="Center" Margin="15,0,0,0" />
+                    </WrapPanel>
+                    <DataGrid x:Name="PenGrid" AutomationProperties.Name="模拟笔参数">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="笔引用" Binding="{Binding Reference}" IsReadOnly="True" Width="1.5*" />
+                            <DataGridTextColumn Header="包内笔号" Binding="{Binding PenNumber}" IsReadOnly="True" Width="*" />
+                            <DataGridTextColumn Header="功率 %" Binding="{Binding Power, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                            <DataGridTextColumn Header="速度 mm/s" Binding="{Binding Speed, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                            <DataGridTextColumn Header="频率 kHz" Binding="{Binding Frequency, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                            <DataGridTextColumn Header="点时间 ms" Binding="{Binding PointTime, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+            <TabItem Header="模拟设备" Padding="12,7">
+                <StackPanel Margin="12">
+                    <TextBlock Text="x86 激光工作进程（选填）" Style="{StaticResource SectionTitle}" />
+                    <DockPanel Margin="0,6,0,4">
+                        <Button Content="浏览…" DockPanel.Dock="Right" Click="Worker_Click" Margin="7,0,0,0" />
+                        <TextBox x:Name="WorkerPathBox" AutomationProperties.Name="x86 模拟工作进程路径" />
+                    </DockPanel>
+                    <TextBlock Text="留空使用进程内模拟。选择工作进程后以模拟模式启动。" Foreground="{StaticResource Muted}" TextWrapping="Wrap" />
+                    <TextBlock Text="模拟故障" Style="{StaticResource SectionTitle}" Margin="0,18,0,6" />
+                    <ComboBox x:Name="FaultChoice" DisplayMemberPath="Label" SelectedValuePath="Value" Width="230"
+                              HorizontalAlignment="Left" AutomationProperties.Name="模拟故障" />
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

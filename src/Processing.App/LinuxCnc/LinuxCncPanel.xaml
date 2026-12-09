@@ -1,0 +1,109 @@
+<UserControl x:Class="Processing.App.LinuxCnc.LinuxCncPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI, Segoe UI"
+             Background="#EEF2F6" Foreground="#182435" FontSize="14">
+    <UserControl.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="10,5" />
+            <Setter Property="MinHeight" Value="30" />
+            <Setter Property="Margin" Value="0,0,6,0" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="6,4" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+        </Style>
+    </UserControl.Resources>
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <DockPanel LastChildFill="True" Margin="0,0,0,12">
+            <TextBlock Text="LinuxCNC" FontSize="24" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,18,0" />
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
+                <TextBox x:Name="AddressBox" Text="http://127.0.0.1:8765/" Width="200" Margin="0,0,8,0" AutomationProperties.Name="服务地址" />
+                <Button x:Name="ConnectButton" Content="连接" Click="Connect_Click" />
+            </StackPanel>
+            <TextBlock x:Name="ConnectionText" Text="未连接" TextWrapping="Wrap" VerticalAlignment="Center" />
+        </DockPanel>
+
+        <Border Grid.Row="1" Background="White" CornerRadius="7" Padding="14,10" Margin="0,0,0,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Text="G53 机床坐标  mm" Foreground="#435970" />
+                    <TextBlock x:Name="PositionText" Text="X —   Y —   Z —" FontFamily="Consolas" FontSize="22" Margin="0,3,0,0" />
+                </StackPanel>
+                <StackPanel Grid.Column="1">
+                    <TextBlock x:Name="MachineText" Text="控制器状态 —" TextWrapping="Wrap" />
+                    <TextBlock x:Name="FeedText" Text="当前进给倍率 —" Foreground="#435970" Margin="0,4,0,0" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Border Grid.Row="2" Background="White" CornerRadius="7" Padding="14,10" Margin="0,0,0,10">
+            <StackPanel>
+                <WrapPanel x:Name="JogControls" IsEnabled="False" VerticalAlignment="Center">
+                    <TextBlock Text="增量点动" VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,12,0" />
+                    <Button Content="X−" Tag="x-" Click="Jog_Click" />
+                    <Button Content="X+" Tag="x+" Click="Jog_Click" />
+                    <Button Content="Y−" Tag="y-" Click="Jog_Click" />
+                    <Button Content="Y+" Tag="y+" Click="Jog_Click" />
+                    <Button Content="Z−" Tag="z-" Click="Jog_Click" />
+                    <Button Content="Z+" Tag="z+" Click="Jog_Click" />
+                    <TextBlock Text="步距 mm" VerticalAlignment="Center" Margin="10,0,5,0" />
+                    <TextBox x:Name="JogDistance" Text="1" Width="55" AutomationProperties.Name="点动步距" />
+                    <TextBlock Text="速度 mm/min" VerticalAlignment="Center" Margin="10,0,5,0" />
+                    <TextBox x:Name="JogVelocity" Text="60" Width="60" AutomationProperties.Name="点动速度" />
+                </WrapPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                    <StackPanel x:Name="FeedControls" Orientation="Horizontal" IsEnabled="False">
+                        <TextBlock Text="进给倍率 %" VerticalAlignment="Center" Margin="0,0,8,0" />
+                        <TextBox x:Name="FeedOverride" Text="100" Width="60" Margin="0,0,6,0" AutomationProperties.Name="目标进给倍率" />
+                        <Button Content="应用" Click="Feed_Click" />
+                    </StackPanel>
+                    <Button x:Name="StopButton" Content="停止模拟" Click="Stop_Click" IsEnabled="False" Margin="10,0,6,0" />
+                    <Button x:Name="QueryButton" Content="查询最近命令" Click="Query_Click" IsEnabled="False" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <DataGrid Grid.Row="3" x:Name="SignalsTable" AutoGenerateColumns="False" IsReadOnly="True"
+                  Background="White" BorderThickness="0" RowHeaderWidth="0" GridLinesVisibility="Horizontal"
+                  CanUserAddRows="False" CanUserDeleteRows="False" AutomationProperties.Name="输入输出状态">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="端子" Binding="{Binding Terminal}" Width="76" />
+                <DataGridTextColumn Header="方向" Binding="{Binding Direction}" Width="72" />
+                <DataGridTextColumn Header="信号" Binding="{Binding Label}" Width="1.1*" />
+                <DataGridTextColumn Header="当前值" Binding="{Binding Value}" Width="86">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="TextBlock">
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Value}" Value="有效">
+                                    <Setter Property="Foreground" Value="#12744A" />
+                                    <Setter Property="FontWeight" Value="SemiBold" />
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding Value}" Value="—">
+                                    <Setter Property="Foreground" Value="#64778B" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="来源" Binding="{Binding Quality}" Width="92" />
+                <DataGridTextColumn Header="HAL 引脚" Binding="{Binding Pin}" Width="1.4*" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock Grid.Row="4" x:Name="CommandText" Text="连接服务后查看输入输出。" TextWrapping="Wrap"
+                   Foreground="#344D66" Margin="0,9,0,0" />
+    </Grid>
+</UserControl>

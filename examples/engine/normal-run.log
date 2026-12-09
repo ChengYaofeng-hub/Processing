@@ -1,0 +1,143 @@
+2026-12-03T04:21:55.3257030+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion  第 0 层，期限 30000 ms。
+2026-12-03T04:21:55.3327533+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/1 移动 Machine X= Y= Z=80
+2026-12-03T04:21:55.3422905+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/1 模拟设备确认动作。
+2026-12-03T04:21:55.3427731+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/2 移动 Machine X=32 Y=50 Z=
+2026-12-03T04:21:55.3555526+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/2 模拟设备确认动作。
+2026-12-03T04:21:55.3619448+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/3 移动 Machine X= Y= Z=25
+2026-12-03T04:21:55.3711551+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/3 模拟设备确认动作。
+2026-12-03T04:21:55.3713481+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/4 设置 vacuum=True
+2026-12-03T04:21:55.3864571+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/4 模拟设备确认动作。
+2026-12-03T04:21:55.4018535+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/5 确认从料堆 foil-10mm 取片
+2026-12-03T04:21:55.4169559+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/5 模拟设备确认动作。
+2026-12-03T04:21:55.4172763+00:00 [料堆更新] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion  foil-10mm 剩余 19 片，顶面 Z=24.9 mm
+2026-12-03T04:21:55.4173419+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/6 移动 Machine X= Y= Z=80
+2026-12-03T04:21:55.4322817+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/6 模拟设备确认动作。
+2026-12-03T04:21:55.4323335+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/7 移动 Work X=12 Y=18 Z=
+2026-12-03T04:21:55.4476204+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/7 模拟设备确认动作。
+2026-12-03T04:21:55.4478495+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/8 滑台到压紧工作位
+2026-12-03T04:21:55.4631958+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/8 模拟设备确认动作。
+2026-12-03T04:21:55.4632777+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/9 移动 Work X= Y= Z=2.1
+2026-12-03T04:21:55.4786291+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/9 模拟设备确认动作。
+2026-12-03T04:21:55.4788720+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/10 确认窗口 W1 已压紧
+2026-12-03T04:21:55.4942430+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-motion/10 模拟设备确认动作。
+2026-12-03T04:21:55.4957608+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-motion  所需反馈已确认。
+2026-12-03T04:21:55.4958102+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  第 0 层，期限 120000 ms。
+2026-12-03T04:21:55.4990139+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/1 准备 1 段激光数据，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser。笔 tack-low-heat#1 功率 10%、速度 100 mm/s、频率 20 kHz、点时间 1 ms
+2026-12-03T04:21:55.5097312+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/1 模拟设备确认动作。
+2026-12-03T04:21:55.5098574+00:00 [激光已准备] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5099445+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/2 请求激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5254134+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/2 模拟设备确认动作。
+2026-12-03T04:21:55.5254531+00:00 [激光许可有效] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5254605+00:00 [激光加工中] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5267658+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/3 激光加工 Software，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5716458+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/3 模拟加工调用返回，等待工序所需反馈。
+2026-12-03T04:21:55.5719797+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/4 释放激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5865695+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/4 模拟设备确认动作。
+2026-12-03T04:21:55.5866163+00:00 [激光模拟完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/laser
+2026-12-03T04:21:55.5866599+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/5 设置 vacuum=False
+2026-12-03T04:21:55.6022091+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W1-tack/5 模拟设备确认动作。
+2026-12-03T04:21:55.6022627+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W1-tack  所需反馈已确认。
+2026-12-03T04:21:55.6022855+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion  第 0 层，期限 30000 ms。
+2026-12-03T04:21:55.6023142+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/1 移动 Machine X= Y= Z=80
+2026-12-03T04:21:55.6176630+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/1 模拟设备确认动作。
+2026-12-03T04:21:55.6177532+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/2 移动 Work X=18 Y=18 Z=
+2026-12-03T04:21:55.6335895+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/2 模拟设备确认动作。
+2026-12-03T04:21:55.6336438+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/3 移动 Work X= Y= Z=2.1
+2026-12-03T04:21:55.6491635+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/3 模拟设备确认动作。
+2026-12-03T04:21:55.6492777+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/4 确认窗口 W2 已压紧
+2026-12-03T04:21:55.6647175+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-motion/4 模拟设备确认动作。
+2026-12-03T04:21:55.6648099+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-motion  所需反馈已确认。
+2026-12-03T04:21:55.6648372+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  第 0 层，期限 120000 ms。
+2026-12-03T04:21:55.6649722+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/1 准备 1 段激光数据，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser。笔 tack-low-heat#1 功率 10%、速度 100 mm/s、频率 20 kHz、点时间 1 ms
+2026-12-03T04:21:55.6804362+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/1 模拟设备确认动作。
+2026-12-03T04:21:55.6804780+00:00 [激光已准备] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.6804849+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/2 请求激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.6965802+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/2 模拟设备确认动作。
+2026-12-03T04:21:55.6966263+00:00 [激光许可有效] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.6966356+00:00 [激光加工中] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.6966700+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/3 激光加工 Software，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.7433890+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/3 模拟加工调用返回，等待工序所需反馈。
+2026-12-03T04:21:55.7435082+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/4 释放激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.7592589+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/4 模拟设备确认动作。
+2026-12-03T04:21:55.7593114+00:00 [激光模拟完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S1-W2-tack/laser
+2026-12-03T04:21:55.7593349+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S1-W2-tack  所需反馈已确认。
+2026-12-03T04:21:55.7593631+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion  第 0 层，期限 30000 ms。
+2026-12-03T04:21:55.7594693+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/1 移动 Machine X= Y= Z=80
+2026-12-03T04:21:55.7747800+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/1 模拟设备确认动作。
+2026-12-03T04:21:55.7748563+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/2 移动 Machine X=47 Y=50 Z=
+2026-12-03T04:21:55.7898947+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/2 模拟设备确认动作。
+2026-12-03T04:21:55.7899944+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/3 移动 Machine X= Y= Z=30
+2026-12-03T04:21:55.8057556+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/3 模拟设备确认动作。
+2026-12-03T04:21:55.8057899+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/4 设置 vacuum=True
+2026-12-03T04:21:55.8217792+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/4 模拟设备确认动作。
+2026-12-03T04:21:55.8376632+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/5 确认从料堆 foil-15mm 取片
+2026-12-03T04:21:55.8531227+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/5 模拟设备确认动作。
+2026-12-03T04:21:55.8532143+00:00 [料堆更新] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion  foil-15mm 剩余 11 片，顶面 Z=29.9 mm
+2026-12-03T04:21:55.8532388+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/6 移动 Machine X= Y= Z=80
+2026-12-03T04:21:55.8683005+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/6 模拟设备确认动作。
+2026-12-03T04:21:55.8683566+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/7 移动 Work X=26 Y=20 Z=
+2026-12-03T04:21:55.8842141+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/7 模拟设备确认动作。
+2026-12-03T04:21:55.8842623+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/8 滑台到压紧工作位
+2026-12-03T04:21:55.9001992+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/8 模拟设备确认动作。
+2026-12-03T04:21:55.9002639+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/9 移动 Work X= Y= Z=2.1
+2026-12-03T04:21:55.9153890+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/9 模拟设备确认动作。
+2026-12-03T04:21:55.9154329+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/10 确认窗口 W1 已压紧
+2026-12-03T04:21:55.9312916+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-motion/10 模拟设备确认动作。
+2026-12-03T04:21:55.9313453+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-motion  所需反馈已确认。
+2026-12-03T04:21:55.9313714+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  第 0 层，期限 120000 ms。
+2026-12-03T04:21:55.9314544+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/1 准备 1 段激光数据，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser。笔 tack-low-heat#1 功率 10%、速度 100 mm/s、频率 20 kHz、点时间 1 ms
+2026-12-03T04:21:55.9465814+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/1 模拟设备确认动作。
+2026-12-03T04:21:55.9466126+00:00 [激光已准备] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:55.9466239+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/2 请求激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:55.9621130+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/2 模拟设备确认动作。
+2026-12-03T04:21:55.9621548+00:00 [激光许可有效] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:55.9621641+00:00 [激光加工中] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:55.9621944+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/3 激光加工 Software，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:56.0085181+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/3 模拟加工调用返回，等待工序所需反馈。
+2026-12-03T04:21:56.0085779+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/4 释放激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:56.0241520+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/4 模拟设备确认动作。
+2026-12-03T04:21:56.0241802+00:00 [激光模拟完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/laser
+2026-12-03T04:21:56.0241983+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/5 设置 vacuum=False
+2026-12-03T04:21:56.0395673+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack ffeb714362f14a3ea0acdc6ba22c3bc1/L0-S2-W1-tack/5 模拟设备确认动作。
+2026-12-03T04:21:56.0396159+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-S2-W1-tack  所需反馈已确认。
+2026-12-03T04:21:56.0396390+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract  第 0 层，期限 30000 ms。
+2026-12-03T04:21:56.0403403+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract ffeb714362f14a3ea0acdc6ba22c3bc1/L0-retract/1 移动 Machine X= Y= Z=80
+2026-12-03T04:21:56.0545969+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract ffeb714362f14a3ea0acdc6ba22c3bc1/L0-retract/1 模拟设备确认动作。
+2026-12-03T04:21:56.0547240+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract ffeb714362f14a3ea0acdc6ba22c3bc1/L0-retract/2 移动 Machine X=75 Y=150 Z=
+2026-12-03T04:21:56.0707888+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract ffeb714362f14a3ea0acdc6ba22c3bc1/L0-retract/2 模拟设备确认动作。
+2026-12-03T04:21:56.0708347+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-retract  所需反馈已确认。
+2026-12-03T04:21:56.0708611+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  第 0 层，期限 120000 ms。
+2026-12-03T04:21:56.0710802+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/1 移动 Work X= Y= Z=5.1
+2026-12-03T04:21:56.0860282+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/1 模拟设备确认动作。
+2026-12-03T04:21:56.0866217+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/2 准备 3 段激光数据，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser。笔 scan-standard#2 功率 20%、速度 200 mm/s、频率 25 kHz、点时间 1 ms
+2026-12-03T04:21:56.1016311+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/2 模拟设备确认动作。
+2026-12-03T04:21:56.1016847+00:00 [激光已准备] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1017025+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/3 请求激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1175492+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/3 模拟设备确认动作。
+2026-12-03T04:21:56.1175883+00:00 [激光许可有效] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1175960+00:00 [激光加工中] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1176120+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/4 激光加工 Software，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1639925+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/4 模拟加工调用返回，等待工序所需反馈。
+2026-12-03T04:21:56.1640570+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/5 释放激光许可，事务 ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1793432+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/5 模拟设备确认动作。
+2026-12-03T04:21:56.1793760+00:00 [激光模拟完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  ffeb714362f14a3ea0acdc6ba22c3bc1/L0-scan/laser
+2026-12-03T04:21:56.1793883+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-scan  所需反馈已确认。
+2026-12-03T04:21:56.1794052+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-slide-up  第 0 层，期限 30000 ms。
+2026-12-03T04:21:56.1794257+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-slide-up ffeb714362f14a3ea0acdc6ba22c3bc1/L0-slide-up/1 抬升滑台
+2026-12-03T04:21:56.1948174+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-slide-up ffeb714362f14a3ea0acdc6ba22c3bc1/L0-slide-up/1 模拟设备确认动作。
+2026-12-03T04:21:56.1948723+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-slide-up  所需反馈已确认。
+2026-12-03T04:21:56.1948948+00:00 [工序开始] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill  第 0 层，期限 120000 ms。
+2026-12-03T04:21:56.1966263+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/1 主轴 Start 500 rpm
+2026-12-03T04:21:56.2104946+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/1 模拟设备确认动作。
+2026-12-03T04:21:56.2110127+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/2 铣削 layers/0000/mill.ngc
+2026-12-03T04:21:56.2414052+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/2 模拟设备确认动作。
+2026-12-03T04:21:56.2420750+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/3 主轴 Stop  rpm
+2026-12-03T04:21:56.2564061+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/3 模拟设备确认动作。
+2026-12-03T04:21:56.2564615+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/4 移动 Machine X= Y= Z=80
+2026-12-03T04:21:56.2713721+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/4 模拟设备确认动作。
+2026-12-03T04:21:56.2714129+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/5 移动 Machine X=30 Y=40 Z=
+2026-12-03T04:21:56.2865799+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/5 模拟设备确认动作。
+2026-12-03T04:21:56.2866487+00:00 [模拟命令提交] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/6 移动 Machine X= Y= Z=85
+2026-12-03T04:21:56.3026230+00:00 [模拟反馈已确认] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill ffeb714362f14a3ea0acdc6ba22c3bc1/L0-mill/6 模拟设备确认动作。
+2026-12-03T04:21:56.3026485+00:00 [模拟工序完成] ffeb714362f14a3ea0acdc6ba22c3bc1 L0-mill  所需反馈已确认。
+2026-12-03T04:21:56.3026598+00:00 [模拟运行完成] ffeb714362f14a3ea0acdc6ba22c3bc1   确认完成 10 个工序。

@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 此项目用于实现 Windows 客户端，负责与工控机上的 LinuxCNC 本地服务通信。 -->
+</Project>

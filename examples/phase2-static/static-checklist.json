@@ -1,0 +1,100 @@
+{
+  "format": "processing.static-comms.manual/1",
+  "id": "stage2-static-bringup",
+  "execution": "manual_review",
+  "axes_policy": "xyz_a_stationary",
+  "field_authorization": null,
+  "site": {
+    "operator": null,
+    "date": null,
+    "ini_path": null,
+    "hal_snapshot": null,
+    "laser_inhibit_verified": null,
+    "laser_inhibit_method": null,
+    "spindle_test_isolation_verified": null,
+    "axes_stationary_evidence": null
+  },
+  "checks": [
+    {
+      "id": "S01",
+      "kind": "io",
+      "action": "read_only_snapshot",
+      "signals": ["laser_start_pulse", "spindle_reset", "spindle_500rpm_mode", "spindle_direction",
+        "spindle_run_command", "vacuum", "positive_pressure_1", "positive_pressure_2",
+        "positive_pressure_3", "laser_done", "spindle_fault", "spindle_running", "spindle_at_speed",
+        "z_axis_fault", "spindle_speed_setpoint"],
+      "expected": "记录实际 HAL 引脚、语义真值和质量。缺少映射或读数时保留待核对。",
+      "result": null
+    },
+    {
+      "id": "S02",
+      "kind": "assert",
+      "action": "stationary_baseline",
+      "expected": "比较 XYZ 和 A 的起始与结束位置，确认轴静止、主轴停止、激光许可撤销及启动输出处于基线。",
+      "result": null
+    },
+    {
+      "id": "S03",
+      "kind": "wait",
+      "action": "observe_stable_baseline",
+      "duration_ms": null,
+      "timeout_ms": null,
+      "expected": "由现场填写采样和等待时间。观察输入基线稳定并记录信号来源，期间不推进后续检查。",
+      "result": null
+    },
+    {
+      "id": "S04",
+      "kind": "io",
+      "action": "review_terminal_transitions",
+      "requires_field_authorization": true,
+      "expected": "按端子表逐项记录空闲、有效、恢复、断线或失电的原始值和语义值。",
+      "result": null
+    },
+    {
+      "id": "S05",
+      "kind": "laser_verify",
+      "action": "sdk_read_only",
+      "requires_independent_laser_inhibit": true,
+      "expected": "在现场确认独立禁光后，保存正常初始化、输入字、指定笔号和关闭的原始结果。",
+      "result": null
+    },
+    {
+      "id": "S06",
+      "kind": "laser_verify",
+      "action": "software_permit_and_stop",
+      "requires_field_authorization": true,
+      "requires_independent_laser_inhibit": true,
+      "expected": "软件路径每事务只授权一次，OT0 保持基线。分别记录撤销、停止请求、SDK 返回和物理反馈。",
+      "result": null
+    },
+    {
+      "id": "S07",
+      "kind": "laser_verify",
+      "action": "external_trigger_review",
+      "requires_field_authorization": true,
+      "requires_independent_laser_inhibit": true,
+      "expected": "软件启动验收后单独核对 IN4、OUT4/PIN20 的一次性边沿和完整事务证据。",
+      "result": null
+    },
+    {
+      "id": "S08",
+      "kind": "spindle_verify",
+      "action": "verify_err_run_coin",
+      "requires_field_authorization": true,
+      "requires_spindle_test_isolation": true,
+      "target_rpm": null,
+      "timeout_ms": null,
+      "expected": "核对给定、方向、启停和 err/run/coin 的一致性。记录故障或未到速时的中止结果。",
+      "result": null
+    },
+    {
+      "id": "S09",
+      "kind": "assert",
+      "action": "restore_and_recheck",
+      "expected": "核实 XYZ/A 保持静止、主轴停止、工序许可已撤销，记录各端子回到已确认的安全基线。",
+      "result": null
+    }
+  ],
+  "outcome": null,
+  "evidence_files": []
+}

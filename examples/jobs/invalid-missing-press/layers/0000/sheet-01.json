@@ -1,0 +1,41 @@
+{
+  "sheet_id": "S1",
+  "stock_id": "foil-10mm",
+  "windows": [
+    {
+      "window_id": "W1",
+      "press_xy_mm": [
+        12,
+        18
+      ],
+      "motion": {
+        "operation_id": "L0-S1-W1-motion",
+        "type": "pick_place_press",
+        "steps": [
+          "lift_to_safe_z",
+          "move_xy_to_stock",
+          "lower_to_pick_z",
+          "vacuum_on",
+          "wait_for_pick",
+          "lift_to_safe_z",
+          "move_xy_to_window",
+          "set_press_work_position"
+        ]
+      },
+      "tack": {
+        "operation_id": "L0-S1-W1-tack",
+        "pen_ref": "tack-low-heat",
+        "points_xy_mm": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

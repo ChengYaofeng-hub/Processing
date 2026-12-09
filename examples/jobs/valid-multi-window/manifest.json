@@ -1,0 +1,18 @@
+{
+  "format_version": "0.4",
+  "units": "mm",
+  "part_frame": "G54",
+  "machine_profile_id": "machine-01",
+  "layers": [{
+    "index": 0,
+    "layer_surface_z_mm": 0.10,
+    "operations": [
+      {"type": "process_sheet", "operation_id": "L0-S1", "sheet": "layers/0000/sheet-01.json"},
+      {"type": "process_sheet", "operation_id": "L0-S2", "sheet": "layers/0000/sheet-02.json"},
+      {"type": "retract_press", "operation_id": "L0-retract", "direction": "Y+"},
+      {"type": "scan", "operation_id": "L0-scan", "paths": "layers/0000/scan-paths.json"},
+      {"type": "slide_up", "operation_id": "L0-slide-up"},
+      {"type": "mill", "operation_id": "L0-mill", "program": "layers/0000/mill.ngc", "tool_id": "T1"}
+    ]
+  }]
+}
